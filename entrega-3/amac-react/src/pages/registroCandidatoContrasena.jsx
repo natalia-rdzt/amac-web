@@ -287,29 +287,67 @@ function RegistroCandidatoContrasena() {
                         </span>
                       </label>
 
-                      <input
-                        type={mostrarContrasena ? "text" : "password"}
-                        id="contrasena"
-                        name="contrasena"
-                        autoComplete="new-password"
-                        value={contrasena}
-                        onChange={(event) =>
-                          setContrasena(event.target.value)
-                        }
-                        required
-                      />
+                      {/* CAMBIO: campo con icono para mostrar u ocultar */}
+                      <div className="campo-contrasena">
+                        <input
+                          className="campo-contrasena__input"
+                          type={mostrarContrasena ? "text" : "password"}
+                          id="contrasena"
+                          name="contrasena"
+                          autoComplete="new-password"
+                          value={contrasena}
+                          onChange={(event) =>
+                            setContrasena(event.target.value)
+                          }
+                          required
+                        />
 
-                      <button
-                        type="button"
-                        className="boton boton--secundario"
-                        onClick={() =>
-                          setMostrarContrasena(!mostrarContrasena)
-                        }
-                      >
-                        {mostrarContrasena
-                          ? "Ocultar contraseña"
-                          : "Mostrar contraseña"}
-                      </button>
+                        <button
+                          type="button"
+                          className="campo-contrasena__boton"
+                          onClick={() =>
+                            setMostrarContrasena(!mostrarContrasena)
+                          }
+                          aria-label={
+                            mostrarContrasena
+                              ? "Ocultar contraseña"
+                              : "Mostrar contraseña"
+                          }
+                          aria-pressed={mostrarContrasena}
+                        >
+                          {mostrarContrasena ? (
+                            /* Icono de ojo tachado */
+                            <svg
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                              strokeWidth="2"
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                              aria-hidden="true"
+                            >
+                              <path d="M3 3l18 18" />
+                              <path d="M10.58 10.59a2 2 0 0 0 2.83 2.83" />
+                              <path d="M9.88 5.09A10.8 10.8 0 0 1 12 4.9c5 0 8.27 4.1 9.5 7.1a11.8 11.8 0 0 1-3.1 4.3" />
+                              <path d="M6.6 6.6A12.2 12.2 0 0 0 2.5 12c.6 1.6 2.1 3.8 4.7 5.4a10.8 10.8 0 0 0 4.8 1.7" />
+                            </svg>
+                          ) : (
+                            /* Icono de ojo */
+                            <svg
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                              strokeWidth="2"
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                              aria-hidden="true"
+                            >
+                              <path d="M2.5 12s3.3-7 9.5-7 9.5 7 9.5 7-3.3 7-9.5 7-9.5-7-9.5-7Z" />
+                              <circle cx="12" cy="12" r="3" />
+                            </svg>
+                          )}
+                        </button>
+                      </div>
 
                       <p className="campo-formulario__ayuda">
                         Mínimo 8 caracteres, una mayúscula, una minúscula
@@ -328,29 +366,67 @@ function RegistroCandidatoContrasena() {
                         </span>
                       </label>
 
-                      <input
-                        type={mostrarConfirmacion ? "text" : "password"}
-                        id="confirmar-contrasena"
-                        name="confirmar-contrasena"
-                        autoComplete="new-password"
-                        value={confirmarContrasena}
-                        onChange={(event) =>
-                          setConfirmarContrasena(event.target.value)
-                        }
-                        required
-                      />
+                      {/* CAMBIO: campo con icono para mostrar u ocultar */}
+                      <div className="campo-contrasena">
+                        <input
+                          className="campo-contrasena__input"
+                          type={mostrarConfirmacion ? "text" : "password"}
+                          id="confirmar-contrasena"
+                          name="confirmar-contrasena"
+                          autoComplete="new-password"
+                          value={confirmarContrasena}
+                          onChange={(event) =>
+                            setConfirmarContrasena(event.target.value)
+                          }
+                          required
+                        />
 
-                      <button
-                        type="button"
-                        className="boton boton--secundario"
-                        onClick={() =>
-                          setMostrarConfirmacion(!mostrarConfirmacion)
-                        }
-                      >
-                        {mostrarConfirmacion
-                          ? "Ocultar contraseña"
-                          : "Mostrar contraseña"}
-                      </button>
+                        <button
+                          type="button"
+                          className="campo-contrasena__boton"
+                          onClick={() =>
+                            setMostrarConfirmacion(!mostrarConfirmacion)
+                          }
+                          aria-label={
+                            mostrarConfirmacion
+                              ? "Ocultar contraseña"
+                              : "Mostrar contraseña"
+                          }
+                          aria-pressed={mostrarConfirmacion}
+                        >
+                          {mostrarConfirmacion ? (
+                            /* Icono de ojo tachado */
+                            <svg
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                              strokeWidth="2"
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                              aria-hidden="true"
+                            >
+                              <path d="M3 3l18 18" />
+                              <path d="M10.58 10.59a2 2 0 0 0 2.83 2.83" />
+                              <path d="M9.88 5.09A10.8 10.8 0 0 1 12 4.9c5 0 8.27 4.1 9.5 7.1a11.8 11.8 0 0 1-3.1 4.3" />
+                              <path d="M6.6 6.6A12.2 12.2 0 0 0 2.5 12c.6 1.6 2.1 3.8 4.7 5.4a10.8 10.8 0 0 0 4.8 1.7" />
+                            </svg>
+                          ) : (
+                            /* Icono de ojo */
+                            <svg
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                              strokeWidth="2"
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                              aria-hidden="true"
+                            >
+                              <path d="M2.5 12s3.3-7 9.5-7 9.5 7 9.5 7-3.3 7-9.5 7-9.5-7-9.5-7Z" />
+                              <circle cx="12" cy="12" r="3" />
+                            </svg>
+                          )}
+                        </button>
+                      </div>
                     </div>
                   </div>
                 </fieldset>

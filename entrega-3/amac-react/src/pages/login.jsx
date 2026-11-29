@@ -210,29 +210,72 @@ function Login() {
                     </span>
                   </label>
 
-                  <input
-                    type={mostrarContrasena ? "text" : "password"}
-                    id="contrasena"
-                    name="contrasena"
-                    autoComplete="current-password"
-                    value={contrasena}
-                    onChange={(event) =>
-                      setContrasena(event.target.value)
-                    }
-                    required
-                  />
+                  {/* Campo de contraseña con icono de ojo */}
+                  <div className="campo-contrasena">
+                    <input
+                      className="campo-contrasena__input"
+                      type={mostrarContrasena ? "text" : "password"}
+                      id="contrasena"
+                      name="contrasena"
+                      autoComplete="current-password"
+                      value={contrasena}
+                      onChange={(event) =>
+                        setContrasena(event.target.value)
+                      }
+                      required
+                    />
 
-                  <button
-                    type="button"
-                    className="boton boton--secundario"
-                    onClick={() =>
-                      setMostrarContrasena(!mostrarContrasena)
-                    }
-                  >
-                    {mostrarContrasena
-                      ? "Ocultar contraseña"
-                      : "Mostrar contraseña"}
-                  </button>
+                    <button
+                      type="button"
+                      className="campo-contrasena__boton"
+                      onClick={() =>
+                        setMostrarContrasena(!mostrarContrasena)
+                      }
+                      aria-label={
+                        mostrarContrasena
+                          ? "Ocultar contraseña"
+                          : "Mostrar contraseña"
+                      }
+                      aria-pressed={mostrarContrasena}
+                      title={
+                        mostrarContrasena
+                          ? "Ocultar contraseña"
+                          : "Mostrar contraseña"
+                      }
+                    >
+                      {mostrarContrasena ? (
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          aria-hidden="true"
+                        >
+                          <path d="M3 3l18 18" />
+                          <path d="M10.6 10.6a2 2 0 002.8 2.8" />
+                          <path d="M9.9 5.2A11.5 11.5 0 0112 5c5 0 9 4 10 7-0.4 1.2-1.3 2.4-2.5 3.5" />
+                          <path d="M6.2 6.2C4 7.5 2.5 9.5 2 12c1 3 5 7 10 7 1.2 0 2.3-.2 3.3-.6" />
+                        </svg>
+                      ) : (
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          aria-hidden="true"
+                        >
+                          <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" />
+                          <circle cx="12" cy="12" r="3" />
+                        </svg>
+                      )}
+                    </button>
+                  </div>
                 </div>
               </div>
             </fieldset>
@@ -251,21 +294,21 @@ function Login() {
           </form>
 
           {/* Enlace para recuperar la contraseña */}
-            <div style={{ textAlign: "center" }}>
-              <Link to="/recuperar-contrasena">
-                ¿Olvidaste tu contraseña?
-              </Link>
-            </div>
+          <div style={{ textAlign: "center" }}>
+            <Link to="/recuperar-contrasena">
+              ¿Olvidaste tu contraseña?
+            </Link>
+          </div>
 
-            {error && (
-              <p
-                className="campo-formulario__ayuda"
-                role="alert"
-                style={{ textAlign: "center" }}
-              >
-                {error}
-              </p>
-            )}
+          {error && (
+            <p
+              className="campo-formulario__ayuda"
+              role="alert"
+              style={{ textAlign: "center" }}
+            >
+              {error}
+            </p>
+          )}
 
           <div
             style={{

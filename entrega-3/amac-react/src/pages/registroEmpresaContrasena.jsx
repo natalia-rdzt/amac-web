@@ -185,7 +185,6 @@ function RegistroEmpresaContrasena() {
           <form className="formulario" onSubmit={manejarEnvio}>
 
             <div className="grupo-campos">
-              <h2>Seguridad de la cuenta</h2>
 
               <div className="rejilla-formulario">
 
