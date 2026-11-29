@@ -89,6 +89,7 @@ Los estados se identifican de la siguiente manera:
 
 
 ## 5. Esquema SQL
+https://drive.google.com/drive/folders/17ofmR5NpiQ4T-hKUrCgn71V6IkyijTZT?usp=drive_link
 
 
 
