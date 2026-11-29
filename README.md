@@ -79,8 +79,8 @@ Los estados se identifican de la siguiente manera:
 | RF-003, RF-051 | Detalle de vacante y opción de llamada telefónica |   ✅ Total |
 | RF-011, RF-012, RF-013 | Registro de candidatos |   ✅ Total |
 | RF-008, RF-009 | Inicio y cierre de sesión |   ✅ Total |
-| RF-004, RF-054 | Postulación y aprobación de candidatos | ⚠️ Parcial |
-| RF-005, RF-006 | Consulta y cancelación de solicitudes | ⚠️ Parcial |
+| RF-004, RF-054 | Postulación y aprobación de candidatos |  ✅ Total |
+| RF-005, RF-006 | Consulta y cancelación de solicitudes |  ✅ Total|
 | RF-015 | Registro de empresas |   ✅ Total |
 | RF-019 | Publicación de vacantes |  ✅ Total |
 | RF-020, RF-021 | Administración de vacantes de la empresa |  ✅ Total |
